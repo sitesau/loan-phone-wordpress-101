@@ -1,0 +1,19 @@
+{
+  "wheel_id": 190,
+  "structure": "umbrella",
+  "slug": "loan-phone-wordpress-101",
+  "project": "truck-finance-options-australia-comparison-6fe2772e49ea3d5c3c53",
+  "parent_t1_ref": "loan-phone-wordpress-150",
+  "node_role": "feeder",
+  "money_target": "loanphone.com.au",
+  "primary_kw": "truck finance options Australia comparison",
+  "intended_url": "https://sitesau.github.io/loan-phone-wordpress-101/",
+  "writeback_nonce": "445a2211bc1c0e57",
+  "links": [
+    {
+      "target_url": "https://vercel-cloudsites-hub.vercel.app/sites-01/truck-finance-options-australia-7be1c9473010a0116803059c814f/",
+      "anchor": "truck finance options Australia",
+      "rel": "follow"
+    }
+  ]
+}
